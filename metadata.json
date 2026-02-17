@@ -1,0 +1,19 @@
+{
+    "title": "Python: The is Operator",
+    "slug": "python-is-operator",
+    "description": "Check object identity with the is operator.",
+    "authors": [
+        "chris-cooling"
+    ],
+    "tags": [
+        "python"
+    ],
+    "duration": 2,
+    "prerequisites": [
+        "python-object-identity",
+        "python-lists-introduction",
+        "python-variables"
+    ],
+    "related": [
+    ]
+}
